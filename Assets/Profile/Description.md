@@ -1,19 +1,14 @@
 ---
 name: Krishiraj Santchurn
 title: Civil Engineering Student
-tagline: Civil and structural engineering, digital delivery, and commercial awareness — brought together to take infrastructure from concept and design through to site.
+tagline: Final-year Monash Civil Engineering (Honours) student, graduating July 2027 and seeking graduate structural engineering roles. Reinforced-concrete and steel design, Revit and structural analysis.
 location: Melbourne, Australia
 email: santchurnkrishiraj@gmail.com
 studentEmail: ksan0037@student.monash.edu
 phone: 0432 399 251
 linkedin: https://www.linkedin.com/in/krishiraj-santchurn
 credentials:
-  - Bachelor of Civil Engineering (Honours) — Monash
-  - CAPM® · Certified Associate in Project Management (PMI)
-  - Advanced Diploma in Accounting and Business (ACCA)
-  - buildingSMART Professional Certification — Entry (openBIM / IFC)
-  - SEED-AI · Deakin University
-  - CPCWHS1001 · White Card
+  - Bachelor of Civil Engineering (Honours) — Monash · graduating July 2027
 ---
 
 I'm a final-year Civil Engineering (Honours) student at Monash University, minoring in Environmental Engineering and graduating in July 2027.

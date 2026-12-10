@@ -326,6 +326,11 @@ function loadItem(kind: ContentKind, folderName: string): ContentItem {
     link:
       typeof data.link === "string" && data.link ? data.link : undefined,
     featured: Boolean(data.featured),
+    order: typeof data.order === "number" ? data.order : undefined,
+    keyDecision:
+      typeof data.keyDecision === "string" && data.keyDecision.trim()
+        ? data.keyDecision.trim()
+        : undefined,
     cover,
     images: usePlaceholder ? placeholderImages : orderedImages,
     galleries: finalGalleries,
@@ -336,9 +341,18 @@ function loadItem(kind: ContentKind, folderName: string): ContentItem {
 
 export function getItems(kind: ContentKind): ContentItem[] {
   const dir = path.join(ASSETS, KIND_FOLDERS[kind]);
+  // Sort by explicit `order` (ascending), then most recent first. Items
+  // without an `order` rank as 50, so a low number pins an item to the top
+  // and a high one (e.g. 90) pushes it below the unordered items.
+  const rank = (item: ContentItem) => item.order ?? 50;
   return listSubdirs(dir)
     .map((folder) => loadItem(kind, folder))
-    .sort(byMostRecent);
+    .sort((a, b) => {
+      const ra = rank(a);
+      const rb = rank(b);
+      if (ra !== rb) return ra < rb ? -1 : 1;
+      return byMostRecent(a, b);
+    });
 }
 
 export function getItemBySlug(

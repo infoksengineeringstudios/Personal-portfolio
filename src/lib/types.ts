@@ -17,6 +17,11 @@ export interface ContentItem {
   /** Optional external URL — a live site or repository for the project. */
   link?: string;
   featured: boolean;
+  /** Optional sort position (lower first; unset = 50). Ties are sorted most
+   * recent first. */
+  order?: number;
+  /** Optional "key design decision" callout shown above the galleries. */
+  keyDecision?: string;
   cover?: string;
   images: MediaFile[];
   /** Gallery sections. One per image subfolder (title = folder name), or a

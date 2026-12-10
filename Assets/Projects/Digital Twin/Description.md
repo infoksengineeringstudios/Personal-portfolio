@@ -5,6 +5,7 @@ role: Researcher — Computer Vision
 summary: "Final-year research project (Monash, supervised by Dr Yihai Fang): a Digital Twin advisory layer using environmental sensing and YOLO computer vision to flag the likely cause of a fire alarm, tested beside a working fire panel. I led the computer-vision work."
 period: Feb 2026 – Nov 2026
 featured: true
+order: 2
 cover: YOLO fire detection.png
 technologies:
   - Digital Twin

@@ -45,7 +45,7 @@ export default function HomePage() {
         />
         <SectionHeading
           index="01"
-          eyebrow="Recent work"
+          eyebrow="Selected work"
           title={projectsIntro.title}
           description={projectsIntro.intro}
           action={

@@ -5,6 +5,8 @@ role: Structural Engineer
 summary: "Fourth-year civil capstone — the structural design of a community gathering place, from a concept comparison (RC vs steel) through to detailed steel design: a Revit model, Autodesk Robot analysis, critical-member checks to AS 4100, and connection details produced in Revit with a custom Revit MCP."
 period: July 2026 – November 2026
 featured: true
+order: 1
+keyDecision: "The Multi-Purpose Room had to be fully open and column-free. That clear span drove the structural strategy: I compared a reinforced-concrete scheme against a structural-steel scheme and recommended **steel**, for the long-span framing over the room, a lighter structure and faster construction. The steel scheme was then modelled in Revit, analysed in Autodesk Robot and its critical members checked to AS 4100 — the galleries below follow that sequence."
 cover: 1. Concept design/Aerial view.png
 technologies:
   - Structural design
@@ -24,7 +26,7 @@ learnings:
 
 ## Overview
 
-A fourth-year civil engineering capstone: the structural design of a community Aboriginal Gathering Place. I lead the **structural discipline**, taking the building from concept design through to a detailed, analysed and documented steel scheme. The project is ongoing — more will be added as it develops.
+A fourth-year civil engineering capstone: the structural design of a community Aboriginal Gathering Place. I lead the **structural discipline**, taking the building from concept design through to a detailed, analysed and documented steel scheme.
 
 ## Concept design
 
@@ -43,6 +45,6 @@ The preferred scheme is modelled in **Revit** and analysed in **Autodesk Robot**
 
 The standout of the detailed phase was producing the steel connection details in Revit through a **Revit MCP** — a Model Context Protocol link that lets Claude drive Revit directly. Claude called Autodesk's Revit MCP server to read and set element parameters and used a desktop link to operate Revit and lay out the detail views; I chose the connection types and sizes and checked every result.
 
-Five connection types cover the whole roof — C1 base plate, C2 cap plate, C3 hub, C4 fin plate, C5 purlin cleat and the C6 bracing connection. The most complex is the **C3 hub**, where four or more roof beams frame into a single column cap; it is drawn as a dimensioned multi-beam typical so one detail covers every hub in the roof. Turning the engineering intent into coordinated Revit details and drawings this way cut the drafting time sharply while keeping me in control of the structural decisions.
+Six connection types cover the whole roof — C1 base plate, C2 cap plate, C3 hub, C4 fin plate, C5 purlin cleat and the C6 bracing connection. The most complex is the **C3 hub**, where four or more roof beams frame into a single column cap; it is drawn as a dimensioned multi-beam typical so one detail covers every hub in the roof. This handed the repetitive drafting to the tool while the structural decisions — and the checking — stayed with me.
 
 The "How the Revit MCP was used" gallery walks through the workflow step by step — plain-English instructions, a full model audit, bulk parameter edits, the problems it caught, the connections it drew, and an honest look at what it couldn't do.

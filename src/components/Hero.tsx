@@ -53,7 +53,7 @@ export function Hero({
 
           {credentials.length > 0 ? (
             <div className="mt-6">
-              <p className="label-mono label-mono--muted">Qualifications</p>
+              <p className="label-mono label-mono--muted">Degree</p>
               <ul className="mt-2.5 flex flex-wrap gap-2">
                 {credentials.map((credential) => (
                   <li

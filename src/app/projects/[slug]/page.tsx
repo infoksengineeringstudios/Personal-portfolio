@@ -90,6 +90,20 @@ export default async function ProjectPage({ params }: PageProps) {
         </header>
       </FadeIn>
 
+      {project.keyDecision ? (
+        <FadeIn>
+          <section
+            aria-label="Key design decision"
+            className="sheet mt-10 max-w-3xl border-l-4 border-l-[var(--accent)] px-6 py-5 sm:px-8 sm:py-6"
+          >
+            <p className="label-mono">Key design decision</p>
+            <div className="mt-3">
+              <MarkdownBody content={project.keyDecision} />
+            </div>
+          </section>
+        </FadeIn>
+      ) : null}
+
       <div className="mt-12 space-y-14">
         {project.galleries.map((group, i) => (
           <ImageGallery
