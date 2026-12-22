@@ -26,7 +26,7 @@ Anna Villa is a two-storey reinforced-concrete house on a coastal lot in Flic en
 
 ## Structural scheme
 
-A C30/37 in-situ RC frame — suspended slabs, columns and beams on pad footings tied by ground beams, with two shear walls for cyclone wind. The frame was analysed to Eurocodes and cross-checked in Autodesk Robot.
+A C30/37 in-situ RC frame — suspended slabs, columns and beams on pad footings tied by ground beams, with two shear walls for lateral stability. The frame was analysed to Eurocodes and cross-checked in Autodesk Robot.
 
 ## Following a change through the structure
 
