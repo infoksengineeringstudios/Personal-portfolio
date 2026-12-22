@@ -6,7 +6,7 @@ summary: "Preliminary reinforced-concrete design for a two-storey coastal villa 
 period: December 2026
 featured: true
 order: 3
-cover: A101 Ground floor plan.png
+cover: S201 First floor framing plan.png
 technologies:
   - Revit 2027
   - Dynamo (Python / Revit API)
