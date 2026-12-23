@@ -11,6 +11,7 @@ interface HeroProps {
   tagline: string;
   resumeUrl?: string;
   credentials?: string[];
+  latest?: { title: string; slug: string };
 }
 
 export function Hero({
@@ -19,6 +20,7 @@ export function Hero({
   tagline,
   resumeUrl,
   credentials = [],
+  latest,
 }: HeroProps) {
   const year = new Date().getFullYear();
 
@@ -33,6 +35,35 @@ export function Hero({
 
       <div className="mx-auto grid w-full max-w-6xl items-center gap-10 px-5 pb-4 pt-10 sm:px-8 sm:pt-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 lg:pb-6 lg:pt-12">
         <FadeIn immediate className="relative z-10 max-w-xl">
+          {latest ? (
+            <Link
+              href={`/projects/${latest.slug}`}
+              className="group mb-5 inline-flex max-w-full items-center gap-2.5 rounded-full border border-[var(--border)] bg-[var(--accent-soft)] py-1.5 pl-2.5 pr-3.5 text-sm transition-colors hover:border-[var(--accent)]"
+            >
+              <span className="relative flex h-2 w-2 shrink-0" aria-hidden="true">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[var(--accent)] opacity-60" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[var(--accent)]" />
+              </span>
+              <span className="label-mono shrink-0 text-subtle">Latest</span>
+              <span className="truncate font-medium text-foreground">
+                {latest.title}
+              </span>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                className="h-4 w-4 shrink-0 text-accent transition-transform duration-300 group-hover:translate-x-0.5"
+              >
+                <path
+                  d="M5 12h14m0 0-5-5m5 5-5 5"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </Link>
+          ) : null}
           <p className="label-mono">
             DWG 001 &mdash; Portfolio &middot; Melbourne, AUS
           </p>

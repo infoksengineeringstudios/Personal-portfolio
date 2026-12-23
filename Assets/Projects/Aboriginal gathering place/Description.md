@@ -5,7 +5,7 @@ role: Structural Engineer
 summary: "Fourth-year civil capstone — the structural design of a community gathering place, from a concept comparison (RC vs steel) through to detailed steel design: a Revit model, Autodesk Robot analysis, critical-member checks to AS 4100, and connection details produced in Revit with a custom Revit MCP."
 period: July 2026 – November 2026
 featured: true
-order: 1
+order: 2
 keyDecision: "The Multi-Purpose Room had to be fully open and column-free. That clear span drove the structural strategy: I compared a reinforced-concrete scheme against a structural-steel scheme and recommended **steel**, for the long-span framing over the room, a lighter structure and faster construction. The steel scheme was then modelled in Revit, analysed in Autodesk Robot and its critical members checked to AS 4100 — the galleries below follow that sequence."
 cover: 1. Concept design/Aerial view.png
 technologies:

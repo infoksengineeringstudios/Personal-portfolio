@@ -5,7 +5,7 @@ role: Design Engineer
 summary: "Preliminary design for a two-storey coastal villa in Mauritius — the full 32-sheet set, architectural and structural, generated from data with AI and Dynamo rather than drawn by hand, working to a senior engineer's member sizes and reinforcement."
 period: December 2026
 featured: true
-order: 3
+order: 1
 cover: A000 Anna Villa garden view.png
 technologies:
   - Revit 2027

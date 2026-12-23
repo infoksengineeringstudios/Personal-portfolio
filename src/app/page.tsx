@@ -36,6 +36,11 @@ export default function HomePage() {
         tagline={profile.tagline}
         resumeUrl={profile.resume?.url}
         credentials={profile.credentials}
+        latest={
+          allProjects[0]
+            ? { title: allProjects[0].title, slug: allProjects[0].slug }
+            : undefined
+        }
       />
 
       <section className="relative mx-auto w-full max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
