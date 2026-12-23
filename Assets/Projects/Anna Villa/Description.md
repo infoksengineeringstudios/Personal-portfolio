@@ -2,7 +2,7 @@
 title: Anna Villa
 discipline: Civil
 role: Design Engineer
-summary: "Preliminary reinforced-concrete design for a two-storey coastal villa in Mauritius — taken from brief to a full 32-sheet issue through an AI-assisted Dynamo/Python workflow, under the direction of a senior structural engineer."
+summary: "Preliminary design for a two-storey coastal villa in Mauritius — the full 32-sheet set, architectural and structural, generated from data with AI and Dynamo rather than drawn by hand, working to a senior engineer's member sizes and reinforcement."
 period: December 2026
 featured: true
 order: 3
@@ -10,32 +10,27 @@ cover: A000 Anna Villa garden view.png
 technologies:
   - Revit 2027
   - Dynamo (Python / Revit API)
-  - Autodesk Robot
-  - Reinforced concrete (Eurocode)
+  - Reinforced concrete
   - AI-assisted workflow (Claude)
   - BIM
 learnings:
-  - Took a two-storey RC villa from brief to a full 32-sheet issue (architectural and structural), under a senior engineer.
-  - Traced a change in terrace use through the slab, beams and foundations.
-  - Drove Revit and Robot from data files via Dynamo and Python, reviewing the AI output critically.
+  - Generated a full 32-sheet preliminary issue (architectural and structural) from data with Dynamo and Python — without drawing a line by hand in Revit.
+  - Worked to a senior engineer's initial member sizes and reinforcement.
+  - Reviewed the AI output for the clashes and errors that still need a human eye.
 ---
 
 ## Overview
 
-Anna Villa is a two-storey reinforced-concrete house on a coastal lot in Flic en Flac, Mauritius. The ground floor holds open living, dining and kitchen with a double garage and a guest suite; the first floor holds the bedrooms and master suite, opening onto a pool, veranda and beach terrace. I set the brief and drawing standards, reviewed every output and directed the corrections, with a senior structural engineer providing the reinforcement and typical details.
+Anna Villa is a two-storey reinforced-concrete house on a coastal lot in Flic en Flac, Mauritius — open living, dining and kitchen with a double garage on the ground floor, and bedrooms and a master suite above, opening onto a pool, veranda and beach terrace. The structural design is the senior engineer's: he set the initial member sizes and the reinforcement. I set the brief and drawing standards and reviewed every sheet.
 
-## Structural scheme
+## Made with Dynamo and AI
 
-A C30/37 in-situ RC frame — suspended slabs, columns and beams on pad footings tied by ground beams, with two shear walls for lateral stability. The frame was analysed to Eurocodes and cross-checked in Autodesk Robot.
+The whole preliminary set — architectural and structural — was generated from data, not drawn by hand. The design lived in data files; a Dynamo graph running Python built the native Revit model and produced the 32 A1 sheets (13 of them structural), with an AI assistant (Claude) writing and running the scripts. A Revit MCP was connected read-only, for inspection. I haven't drawn a single line in Revit for this project.
 
-## Following a change through the structure
+## Looks right, still needs a human eye
 
-The clearest engineering thread was one coordination change: an occupied terrace moved off the garage roof onto the living-room roof. That single move rippled through the structure — a slab set-down, added terrace and planter loads, and reworked beams and footings — while the garage roof reverted to non-accessible use.
-
-## Workflow
-
-The design lived in data files. A Dynamo graph running Python built the native Revit model, and a separate script built the Robot analysis model; an AI assistant (Claude) wrote and ran the scripts and generated the drawings, which I reviewed and corrected throughout. A Revit MCP was connected read-only, for inspection — the build ran through Dynamo and Python. The set was issued as 32 A1 sheets, 13 of them structural.
+At first glance the sheets read well, but minor errors are expected with an AI-generated model and need review before anything is finalised. On A-101, for example, a bedroom and an ensuite overlap their door swings — small architectural clashes to clean up. Catching these is exactly where the engineer's review comes in.
 
 ## Status
 
-Preliminary — issued for review, not yet signed off by a registered engineer.
+Preliminary. The initial sizes and reinforcement are the senior engineer's; full structural analysis in Autodesk Robot is still to come (a separate piece of work).
